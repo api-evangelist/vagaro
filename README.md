@@ -1,4 +1,4 @@
-# Vagaro (vagaro)
+# Vagaro
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,107 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Vagaro is a cloud platform for salon, spa, and fitness/wellness business management - scheduling, point of sale and payments, marketing, and a consumer booking marketplace (Vagaro.com and the Vagaro app). Vagaro publishes a real developer surface at docs.vagaro.com, a readme.io-hosted "PUBLIC - Enterprise Business API V2" site with a documented OAuth-style Access Token endpoint, five REST capability areas (Employee Management, Locations, Appointments, Customers, Employees), and an outbound Webhooks system covering Appointments, Customers, Employees, Transactions, Form Responses, and Business Locations plus booking-widget interaction events, with fully specified event payloads.
+Vagaro is a cloud platform for salon, spa, and fitness/wellness business management - scheduling, point of sale and payments, marketing, and a consumer booking marketplace (Vagaro.com and the Vagaro app). Vagaro publishes a real developer surface at docs.vagaro.com, a readme.io-hosted "PUBLIC - Enterprise Business API V2" site with a documented OAuth-style Access Token endpoint, five REST capability areas (Employee Management, Locations, Appointments, Customers, Employees), and an outbound Webhooks system covering Appointments, Customers, Employees, Transactions, Form Responses, and Business Locations plus booking- widget interaction events, with fully specified event payloads. Access is gated behind Settings, Developers, APIs & Webhooks inside a Vagaro business account. It requires a paid, non-trial subscription with Credit Card Processing enabled on the computer, tablet, Pay Desk, or PayPro version, a submitted request form, and roughly five to seven business days for approval before credentials and full endpoint reference detail become visible.
 
-**Access model: partner/approval-gated, not self-serve.** Enabling APIs & Webhooks requires a request submitted from Settings > Developers > APIs & Webhooks inside a Vagaro business account, a paid non-trial subscription with Credit Card Processing enabled on the computer, tablet, Pay Desk, or PayPro version, and roughly five to seven business days of Vagaro review before credentials and the full authenticated reference become visible. Only the Access Token endpoint (method, path, request fields, response codes) and the Webhook event payload schemas are visible on the public documentation without an approved account. The Appointments, Customers, Employees, Employee Management, and Locations REST endpoints documented in this repository are **honestly modeled** from Vagaro's own capability-level descriptions of those areas and from confirmed webhook payload field names - real resource nouns and fields, not fabricated, but not independently verified against a live authenticated response.
+**Areas:** Salon · Spa · Fitness · Wellness · Scheduling · Booking · Vertical SaaS
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/vagaro/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/vagaro/refs/heads/main/apis.yml)
+## Vagaro on APIs.io
 
-## Tags
+Everything profiled for Vagaro is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vagaro/](https://apis.io/providers/vagaro/)** — or go straight to one of the APIs or properties below.
 
-- Salon
-- Spa
-- Fitness
-- Wellness
-- Scheduling
-- Booking
-- Vertical SaaS
+### APIs (7)
 
-## Timestamps
+- [Vagaro Webhooks](https://apis.io/apis/vagaro/vagaro-webhooks/) — Outbound event notifications - HTTP POST requests to a merchant- registered HTTPS endpoint, not a WebSocket - fired whenever Appointments, Customers,…
+- [Vagaro Appointments API](https://apis.io/apis/vagaro/vagaro-appointments-api/) — Appointment status, timing, and service-provider details. Endpoints modeled.
+- [Vagaro Authentication API](https://apis.io/apis/vagaro/vagaro-authentication-api/) — Access token issuance for the Enterprise Business API.
+- [Vagaro Customers API](https://apis.io/apis/vagaro/vagaro-customers-api/) — Customer contact information and tags. Endpoints modeled.
+- [Vagaro Employee Management API](https://apis.io/apis/vagaro/vagaro-employee-management-api/) — Assign/unassign staff across locations and provision calendars. Endpoints modeled.
+- [Vagaro Employees API](https://apis.io/apis/vagaro/vagaro-employees-api/) — Service provider contact information and reporting relationships. Endpoints modeled.
+- [Vagaro Locations API](https://apis.io/apis/vagaro/vagaro-locations-api/) — Single- and multi-location business details. Endpoints modeled.
 
-- **Created:** 2026-07-03
-- **Modified:** 2026-07-03
+### Published properties
 
-## APIs
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-### Vagaro Access Token API
+#### Agentic access (1)
 
-Exchanges a partner clientId and clientSecretKey, plus a comma-separated list of requested scopes, for a bearer access token scoped to a business region - `POST https://api.vagaro.com/{region}/api/v2/merchants/generate-access-token`. Documented response codes are 200 (issued), 400 (bad request), 401 (unauthorized), and 429 (too many requests). **Confirmed real** from Vagaro's public reference page.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Human URL:** [https://docs.vagaro.com/public/reference/generate-access-token](https://docs.vagaro.com/public/reference/generate-access-token)
-- **Base URL:** `https://api.vagaro.com`
+- [Vagaro Agentic Access](https://apis.io/agentic-access/vagaro/vagaro-agentic-access/)
 
-#### Properties
+#### Collections (6)
 
-- [Documentation](https://docs.vagaro.com/public/reference/api-introduction)
-- [API Reference](https://docs.vagaro.com/public/reference/generate-access-token)
-- [OpenAPI](openapi/vagaro-openapi.yml)
+Postman and Open Collection request collections.
 
-### Vagaro Appointments API
+- [Vagaro Enterprise Business API (Partial, Community-Modeled) Appointments API](https://apis.io/collections/vagaro/open-vagaro-appointments-api/)
+- [Vagaro Enterprise Business API (Partial, Community-Modeled) Appointments Authentication API](https://apis.io/collections/vagaro/open-vagaro-authentication-api/)
+- [Vagaro Enterprise Business API (Partial, Community-Modeled) Appointments Customers API](https://apis.io/collections/vagaro/open-vagaro-customers-api/)
+- [Vagaro Enterprise Business API (Partial, Community-Modeled) Appointments Employee Management API](https://apis.io/collections/vagaro/open-vagaro-employee-management-api/)
+- [Vagaro Enterprise Business API (Partial, Community-Modeled) Appointments Employees API](https://apis.io/collections/vagaro/open-vagaro-employees-api/)
+- [Vagaro Enterprise Business API (Partial, Community-Modeled) Appointments Locations API](https://apis.io/collections/vagaro/open-vagaro-locations-api/)
 
-Retrieve appointment records - booking status, start/end time, service and service provider, customer, and booking source. Modeled from Vagaro's documented capability summary and the confirmed Appointment webhook payload schema.
+#### Security (2)
 
-- **Human URL:** [https://docs.vagaro.com/public/reference/api-introduction](https://docs.vagaro.com/public/reference/api-introduction)
-- **Base URL:** `https://api.vagaro.com`
-- **Endpoints modeled:** yes
+Authentication, trust centre, and vulnerability disclosure.
 
-### Vagaro Customers API
+- [Vagaro Authentication](https://apis.io/security/vagaro/vagaro-authentication/)
+- [Vagaro Domain Security](https://apis.io/security/vagaro/vagaro-domain-security/)
 
-Retrieve customer contact information and profile tags. Modeled from Vagaro's documented capability summary and the confirmed Customer webhook payload schema.
+#### Plans and pricing (1)
 
-- **Human URL:** [https://docs.vagaro.com/public/reference/api-introduction](https://docs.vagaro.com/public/reference/api-introduction)
-- **Base URL:** `https://api.vagaro.com`
-- **Endpoints modeled:** yes
+Published plans, tiers and prices.
 
-### Vagaro Employees API
+- [Vagaro Plans Pricing](https://apis.io/plans/vagaro/vagaro-plans-pricing/)
 
-Retrieve service provider details - contact information and reporting relationships. Modeled from Vagaro's documented capability summary and the confirmed Employee webhook payload schema.
+#### Rate limits (1)
 
-- **Human URL:** [https://docs.vagaro.com/public/reference/api-introduction](https://docs.vagaro.com/public/reference/api-introduction)
-- **Base URL:** `https://api.vagaro.com`
-- **Endpoints modeled:** yes
+Published request limits.
 
-### Vagaro Employee Management API
+- [Vagaro Rate Limits](https://apis.io/rate-limits/vagaro/vagaro-rate-limits/)
 
-Assign and unassign employees across multiple business locations with a specified access level, and provision or deprovision a bookable calendar for an employee. Modeled from Vagaro's documented capability summary.
+#### FinOps (1)
 
-- **Human URL:** [https://docs.vagaro.com/public/reference/api-introduction](https://docs.vagaro.com/public/reference/api-introduction)
-- **Base URL:** `https://api.vagaro.com`
-- **Endpoints modeled:** yes
+What the API costs to run, by operation.
 
-### Vagaro Locations API
+- [Vagaro Finops](https://apis.io/finops/vagaro/vagaro-finops/)
 
-Retrieve single- or multi-location business details for a Vagaro account. Modeled from Vagaro's documented capability summary and the confirmed Business Location webhook payload schema.
+## Where to find this API
 
-- **Human URL:** [https://docs.vagaro.com/public/reference/api-introduction](https://docs.vagaro.com/public/reference/api-introduction)
-- **Base URL:** `https://api.vagaro.com`
-- **Endpoints modeled:** yes
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-### Vagaro Webhooks
-
-Outbound event notifications - HTTP POST requests to a merchant-registered HTTPS endpoint, not a WebSocket - fired whenever Appointments, Customers, Employees, Transactions, Form Responses, or Business Locations change, plus booking-widget interaction events. Each event carries an `id`, `createdDate`, `type`, `action` (created/updated/deleted), and a typed payload. A business may register up to 10 webhooks. **Confirmed real** and fully documented, though enabling it requires Enterprise Sales approval.
-
-- **Human URL:** [https://docs.vagaro.com/public/docs/introduction](https://docs.vagaro.com/public/docs/introduction)
-
-#### Properties
-
-- [Introduction](https://docs.vagaro.com/public/docs/introduction)
-- [Webhook Events Index](https://docs.vagaro.com/public/docs/webhook-events)
-- [Appointment Events](https://docs.vagaro.com/public/docs/appointment-events)
-- [Securing Webhook Endpoint](https://docs.vagaro.com/public/docs/securing-webhook-endpoint)
-- [Retry Policy](https://docs.vagaro.com/public/docs/retry-policy)
-- [Support: Set Up Webhooks From Vagaro](https://support.vagaro.com/hc/en-us/articles/29521637950875-Set-Up-Webhooks-From-Vagaro)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/vagaro)
 - [Website](https://www.vagaro.com/pro)
 - [Documentation](https://docs.vagaro.com/)
-- [Plans](plans/vagaro-plans-pricing.yml)
-- [Rate Limits](rate-limits/vagaro-rate-limits.yml)
-- [Fin Ops](finops/vagaro-finops.yml)
+- [Blog](https://www.vagaro.com/pro/updates)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 19.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 23.6 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 7.9 |
+
+**Agent readiness 17.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vagaro/](https://apis.io/providers/vagaro/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vagaro: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vagaro/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
