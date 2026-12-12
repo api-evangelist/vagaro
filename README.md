@@ -92,6 +92,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Vagaro Agentic Access](https://apis.io/agentic-access/vagaro/vagaro-agentic-access/)
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AccessTokenRequest](https://apis.io/schemas/vagaro/vagaro-access-token-request/)
+- [AccessTokenResponse](https://apis.io/schemas/vagaro/vagaro-access-token-response/)
+- [Appointment](https://apis.io/schemas/vagaro/vagaro-appointment/)
+- [Customer](https://apis.io/schemas/vagaro/vagaro-customer/)
+- [Employee](https://apis.io/schemas/vagaro/vagaro-employee/)
+- [Location](https://apis.io/schemas/vagaro/vagaro-location/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vagaro Context](https://apis.io/jsonld/vagaro/vagaro-context/)
+
 #### Collections (6)
 
 Postman and Open Collection request collections.
@@ -102,6 +119,12 @@ Postman and Open Collection request collections.
 - [Vagaro Enterprise Business API (Partial, Community-Modeled) Appointments Employee Management API](https://apis.io/collections/vagaro/open-vagaro-employee-management-api/)
 - [Vagaro Enterprise Business API (Partial, Community-Modeled) Appointments Employees API](https://apis.io/collections/vagaro/open-vagaro-employees-api/)
 - [Vagaro Enterprise Business API (Partial, Community-Modeled) Appointments Locations API](https://apis.io/collections/vagaro/open-vagaro-locations-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vagaro API Rules](https://apis.io/rules/vagaro/vagaro-rules/)
 
 #### Security (2)
 
@@ -134,22 +157,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.vagaro.com/pro)
 - [Documentation](https://docs.vagaro.com/)
+- [Getting started](https://docs.vagaro.com/public/docs/getting-started)
+- [Pricing](https://www.vagaro.com/pro/pricing)
+- [Sign up](https://www.vagaro.com/signup-1?licence=1&promocode=30DAYS)
+- [Support](https://support.vagaro.com/)
 - [Blog](https://www.vagaro.com/pro/updates)
+- [Trust centre](https://www.vagaro.com/pro/trust-center)
+- [Privacy policy](https://www.vagaro.com/pro/privacy)
+- [Status](https://status.vagaro.com/)
 
 ## API Evangelist rating
 
-**Kin Score 19.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 20.1** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 23.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 25.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 26.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -159,8 +189,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -172,8 +202,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vagaro/](https://apis.io/providers/vagaro/).
 
